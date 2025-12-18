@@ -1,0 +1,25 @@
+.container{
+    border: 2px solid black;
+    margin-top: 25px;
+}
+
+.row{
+    border: 2px solid red;
+}
+
+
+.orange {
+    background-color:orange;
+}
+
+.pink{
+    background-color:pink;
+}
+
+.blue {
+    background-color:blue;
+}
+
+.green {
+    background-color:green;
+}

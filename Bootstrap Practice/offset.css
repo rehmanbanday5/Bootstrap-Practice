@@ -1,0 +1,16 @@
+
+.container {
+  border: 2px solid black;
+  margin-top: 50px;
+}
+
+
+.container .row .col-5 {
+  background-color: pink;
+}
+
+
+.container .row .col-2 {
+  background-color: blue;
+  color: white;
+}
